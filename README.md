@@ -21,6 +21,7 @@ Hi, I'm Dharmik! I'm an M.Sc. Data Science student in Berlin (graduating Feb 202
   pages={865-870},
   doi={10.1109/ICAI71882.2026.11821735}
 }
+</details>
 
 ## 💻 Tech Stack:
 
