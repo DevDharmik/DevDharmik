@@ -9,9 +9,6 @@ Hi, I'm Dharmik! I'm an M.Sc. Data Science student in Berlin (graduating Feb 202
 ## 📄 Publications:
 - **Cross-Dataset Consensus Anomaly Detection in Smart Building Energy and Environmental Sensor Streams** — *Dharmik Champaneri, Shan Faiz* · 2026 International Conference Automatics and Informatics (ICAI), IEEE, pp. 865–870 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11821735) · DOI: [`10.1109/ICAI71882.2026.11821735`](https://doi.org/10.1109/ICAI71882.2026.11821735)
 
-<details>
-<summary>BibTeX Citation</summary>
-
 ```bibtex
 @INPROCEEDINGS{11821735,
   author={Champaneri, Dharmik and Faiz, Shan},
@@ -21,7 +18,7 @@ Hi, I'm Dharmik! I'm an M.Sc. Data Science student in Berlin (graduating Feb 202
   pages={865-870},
   doi={10.1109/ICAI71882.2026.11821735}
 }
-</details>
+```
 
 ## 💻 Tech Stack:
 
